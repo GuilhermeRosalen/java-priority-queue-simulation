@@ -17,4 +17,4 @@ The application manages two distinct flows: **Priority** and **Regular** custome
 ## How to Run
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/GuilhermeRosalen/priority-queue-simulation.git](https://github.com/GuilhermeRosalen/priority-queue-simulation.git)
+   git clone [https://github.com/GuilhermeRosalen/java-priority-queue-simulation.git](https://github.com/GuilhermeRosalen/java-priority-queue-simulation.git)
