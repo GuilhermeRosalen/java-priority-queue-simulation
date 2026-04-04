@@ -15,6 +15,33 @@ The application manages two distinct flows: **Priority** and **Regular** custome
 * If the priority queue is empty, the system automatically flushes the regular queue to ensure no request is left behind.
 
 ## How to Run
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/GuilhermeRosalen/java-priority-queue-simulation.git](https://github.com/GuilhermeRosalen/java-priority-queue-simulation.git)
+To run this project, ensure you have JDK 24 installed on your machine.
+
+1. Clone the Repository
+First, clone the repository to your local machine using the terminal:
+
+Bash
+git clone https://github.com/YourUsername/your-repository-name.git
+cd your-repository-name
+2. Check Java Version
+Verify that you are using Java 24:
+
+Bash
+java -version 
+3. Compile and Run
+
+Bash
+javac java-priority-queue-simulation.java
+
+Run the program:
+
+Bash
+java java-priority-queue-simulation
+Running with an IDE (Optional)
+If you prefer using an IDE:
+
+Open the project folder in your IDE.
+
+Set the Project SDK to Java 24 in the project settings.
+
+Run the Main class by clicking the "Run" button (green play icon).
